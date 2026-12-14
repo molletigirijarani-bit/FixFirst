@@ -46,7 +46,7 @@ function PublicHome() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/FixFirst">
       <Routes>
         {/* Public Landing & Customer Homepage */}
         <Route path="/" element={<PublicHome />} />
